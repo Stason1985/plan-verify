@@ -1,11 +1,11 @@
 {
   "version": "1.0.0",
   "name": "plan-verify",
-  "description": "Разбирает бриф на требования, строит план задач и критерии приёмки, показывает расхождения. Собственный оффлайн-слой над нашими скиллами. Parses a brief into requirements, builds a task plan with acceptance criteria and reports gaps. Our own offline layer on top of our skills.",
+  "description": "Spec → план → задачи → критерии → проверка. Spec to verified tasks.",
   "servers": [
     {
       "name": "io.github.Stason1985/plan-verify",
-      "description": "Разбирает бриф на требования, строит план задач и критерии приёмки, показывает расхождения. Собственный оффлайн-слой над нашими скиллами. Parses a brief into requirements, builds a task plan with acceptance criteria and reports gaps. Our own offline layer on top of our skills.",
+      "description": "Spec → план → задачи → критерии → проверка. Spec to verified tasks.",
       "version": "0.1.0",
       "packages": [
         {

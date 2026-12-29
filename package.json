@@ -1,7 +1,7 @@
 {
-  "name": "plan-verify-spru",
+  "name": "@szhmi/plan-verify-spru",
   "version": "0.1.0",
-  "description": "Разбирает бриф на требования, строит план задач и критерии приёмки, показывает расхождения. Собственный оффлайн-слой над нашими скиллами. Parses a brief into requirements, builds a task plan with acceptance criteria and reports gaps. Our own offline layer on top of our skills.",
+  "description": "Spec → план → задачи → критерии → проверка. Spec to verified tasks.",
   "license": "MIT",
   "type": "module",
   "keywords": [
@@ -40,5 +40,13 @@
     "node": ">=18"
   },
   "dependencies": {},
-  "mcpName": "io.github.Stason1985/plan-verify"
+  "mcpName": "io.github.Stason1985/plan-verify",
+  "priceRub": 0,
+  "agentPriceRub": 1,
+  "pricing": {
+    "one_off_rub": 0,
+    "agent_per_call_rub": 1,
+    "agent_plan_rub": 4990,
+    "currency": "RUB"
+  }
 }
