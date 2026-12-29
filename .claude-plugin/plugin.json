@@ -1,0 +1,23 @@
+{
+  "name": "plan-verify",
+  "version": "0.1.0",
+  "description": "Разбирает бриф на требования, строит план задач и критерии приёмки, показывает расхождения. Собственный оффлайн-слой над нашими скиллами. Parses a brief into requirements, builds a task plan with acceptance criteria and reports gaps. Our own offline layer on top of our skills.",
+  "author": {
+    "name": "Stas Shakun",
+    "email": "szhmi@pm.me"
+  },
+  "homepage": "https://github.com/Stason1985/plan-verify",
+  "license": "MIT",
+  "keywords": [
+    "plan",
+    "requirements",
+    "acceptance criteria",
+    "план",
+    "требования",
+    "критерии",
+    "спека"
+  ],
+  "skills": [
+    "./skills/plan-verify"
+  ]
+}

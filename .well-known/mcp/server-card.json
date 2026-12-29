@@ -1,0 +1,20 @@
+{
+  "name": "io.github.Stason1985/plan-verify",
+  "version": "0.1.0",
+  "description": "Разбирает бриф на требования, строит план задач и критерии приёмки, показывает расхождения. Собственный оффлайн-слой над нашими скиллами. Parses a brief into requirements, builds a task plan with acceptance criteria and reports gaps. Our own offline layer on top of our skills.",
+  "title": "Plan Verify — планирование с проверкой",
+  "websiteUrl": "https://spru-skills-mcp.spru.run/mcp/plan-verify/mcp",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "plan-verify-spru",
+      "version": "0.1.0"
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://spru-skills-mcp.spru.run/mcp/plan-verify/mcp"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "name": "plan-verify-spru",
+  "version": "0.1.0",
+  "description": "Разбирает бриф на требования, строит план задач и критерии приёмки, показывает расхождения. Собственный оффлайн-слой над нашими скиллами. Parses a brief into requirements, builds a task plan with acceptance criteria and reports gaps. Our own offline layer on top of our skills.",
+  "license": "MIT",
+  "type": "module",
+  "keywords": [
+    "plan",
+    "requirements",
+    "acceptance criteria",
+    "план",
+    "требования",
+    "критерии",
+    "спека",
+    "mcp",
+    "agent-skills",
+    "claude-code",
+    "offline",
+    "russian"
+  ],
+  "author": "Spru <szhmi@pm.me>",
+  "homepage": "https://spru-skills-mcp.spru.run/mcp/plan-verify/mcp",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Stason1985/plan-verify.git"
+  },
+  "files": [
+    "skills/",
+    "README.md",
+    "README.en.md",
+    "LICENSE",
+    "INSTALL.md",
+    "server.json",
+    "examples/"
+  ],
+  "bin": {
+    "plan-verify-spru": "skills/plan-verify/scripts/plan_verify.py"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {},
+  "mcpName": "io.github.Stason1985/plan-verify"
+}
